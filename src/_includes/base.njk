@@ -1,0 +1,35 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title or site.title }}</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="{{ bodyClass }}">
+{% if site.hero != false %}<div class="hero" role="presentation"></div>{% endif %}
+<nav class="side" aria-label="Primary">
+  <p class="site"><a href="/">{{ site.title }}</a></p>
+  <ul class="primary">
+    <li><a href="/"          {% if page.url == "/" %}aria-current="page"{% endif %}>home</a></li>
+    <li><a href="/words/"  {% if "/words/" in page.url %}aria-current="page"{% endif %}>words?</a></li>
+    <li><a href="/photos/"   {% if "/photos/" in page.url %}aria-current="page"{% endif %}>photos</a></li>
+    <li><a href="/draws/"    {% if "/draws/" in page.url %}aria-current="page"{% endif %}>art(real)</a></li>
+    <li><a href="/code/"    {% if "/genart/" in page.url %}aria-current="page"{% endif %}>art(unreal?)</a></li>
+    <li><a href="/about/"    {% if "/about/" in page.url %}aria-current="page"{% endif %}>about</a></li>     
+  </ul>
+  <hr>
+</nav>
+
+<div class="shell">
+  
+  <main>{{ content | safe }}</main>
+
+  <footer>
+    <hr>
+    <nav class="footer-links" aria-label="Contact n stuff">
+      <a href="mailto:what@flowerses.gay">
+      <span id="email-link">emails(i will treasure them)</span>
+      </a>
+    </nav>
+ </footer>
+</div>
+</body>
+</html>

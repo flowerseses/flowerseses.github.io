@@ -1,0 +1,26 @@
+---
+layout: base.njk
+bodyClass: wide
+pagination:
+  data: albums
+  size: 1
+  alias: album
+permalink: "/photos/{{ album.slug }}/index.html"
+eleventyComputed:
+  title: "{{ album.title }}"
+---
+<h1>{{ album.title }}</h1>
+<div class="gallery">
+{%- for img in album.images %}
+  {%- set i = loop.index %}
+  <figure id="t-{{ i }}">
+    <a href="#p-{{ i }}"><img src="/photos/{{ album.slug }}/{{ img.file }}" width="480"
+       sizes="(min-width: 60em) 22rem, 45vw" alt="{{ img.alt }}"></a>
+    <figcaption>{{ img.alt }}</figcaption>
+  </figure>
+  <figure class="lb" id="p-{{ i }}">
+    <a class="lb-close" href="#t-{{ i }}">close ×</a>
+    <img src="/photos/{{ album.slug }}/{{ img.file }}" eleventy:widths="1600" alt="{{ img.alt }}">
+  </figure>
+{%- endfor %}
+</div>

@@ -1,0 +1,15 @@
+---
+layout: base.njk
+title: Photos
+bodyClass: wide
+---
+albums. mostly ancient history.
+<div class="gallery">
+{%- for album in albums %}
+  {%- set cover = album.images[0] %}
+  <figure><a href="/photos/{{ album.slug }}/">
+    <img src="/photos/{{ album.slug }}/{{ cover.file }}" width="480"
+         alt="{{ cover.alt }}" loading="lazy" decoding="async">
+  </a><figcaption>{{ album.title }}</figcaption></figure>
+{%- endfor %}
+</div>
