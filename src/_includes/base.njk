@@ -8,11 +8,10 @@
 <nav class="side" aria-label="Primary">
   <p class="site"><a href="/">{{ site.title }}</a></p>
   <ul class="primary">
-    <li><a href="/"          {% if page.url == "/" %}aria-current="page"{% endif %}>home</a></li>
     <li><a href="/words/"  {% if "/words/" in page.url %}aria-current="page"{% endif %}>words?</a></li>
     <li><a href="/photos/"   {% if "/photos/" in page.url %}aria-current="page"{% endif %}>photos</a></li>
-    <li><a href="/draws/"    {% if "/draws/" in page.url %}aria-current="page"{% endif %}>art(real)</a></li>
-    <li><a href="/code/"    {% if "/genart/" in page.url %}aria-current="page"{% endif %}>art(unreal?)</a></li>
+    <li><a href="/draws/"    {% if "/draws/" in page.url %}aria-current="page"{% endif %}>draws</a></li>
+    <li><a href="/code/"    {% if "/genart/" in page.url %}aria-current="page"{% endif %}>code/art</a></li>
     <li><a href="/about/"    {% if "/about/" in page.url %}aria-current="page"{% endif %}>about</a></li>     
   </ul>
   <hr>

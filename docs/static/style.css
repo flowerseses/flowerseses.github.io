@@ -38,7 +38,7 @@ body{
 /* sidebar for navigs */
 .side{
   position:fixed;
-  top:50; left:0; bottom:0;
+  top:150; left:0; bottom:0;
   width:var(--side);
   padding:var(--top) var(--nav-pad) var(--nav-pad) var(--nav-pad);
   overflow-y:auto;
