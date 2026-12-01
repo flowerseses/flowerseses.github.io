@@ -1,9 +1,11 @@
 [
   {
-    "slug": "nothing-here",
-    "title": "nope. nothing",
+    "slug": "another-time",
+    "title": "an impersonal history in vignettes",
     "images": [
-      { "file": "nope.jpg", "alt": "an bright" }
+      { "file": "alight.jpg", "alt": "2013. croatia. a weird time"},
+      { "file": "roofset.jpg", "alt": "a crush(crash?)"},
+      { "file": "roofset2.jpg", "alt": "again"}
     ]
   }
 ]

@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "clean":   "node scripts/clean.mjs",
+    "clean": "node scripts/clean.mjs",
     "build": "npm run clean && eleventy",
     "dev": "eleventy --serve --output=_site"
   },
@@ -14,7 +14,6 @@
     "url": "git+https://github.com/flowerseses/flowerseses.github.io.git"
   },
   "keywords": [],
-  "author": "",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/flowerseses/flowerseses.github.io/issues"

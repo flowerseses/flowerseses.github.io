@@ -9,7 +9,7 @@ permalink: "/photos/{{ album.slug }}/index.html"
 eleventyComputed:
   title: "{{ album.title }}"
 ---
-<h1>{{ album.title }}</h1>
+<h3>{{ album.title }}</h3>
 <div class="gallery">
 {%- for img in album.images %}
   {%- set i = loop.index %}
