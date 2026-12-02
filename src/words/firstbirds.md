@@ -49,7 +49,7 @@ Instead, I watch videos. I read papers. There is so much research into their flo
 I keep wondering what happens when that awareness... isn't great? what does one bird failing the flock look like? 2? 10? when does this break down? (this makes me sad. But there is something here. I keep thinking about starlings and packet loss, noisy signals, leader election/reelection in networked systems. It is all a mess, but such an interesting mess.)
 
 ## Tits, tails and drawings
-I keep trying to draw birds (badly). A friend of mine loves these tiny, fragile birds, not really tits (maybe? I don't know what they are, and am bad at remembering it) with these long, silly tails. These are my favorite thing to draw, and I am so excited to share every bad, silly, dumb drawing of them I make. (I should remember to add the digital angy one here too)
+I keep trying to draw birds (badly). A friend of mine loves these tiny, fragile birds, not really tits (maybe? I don't know what they are, and am bad at remembering it) with these long, silly tails. These are my favorite thing to draw, and I am so excited to share every bad, silly, dumb drawing of them I make.
 
 {% photo "birds/7.jpg" %}
 
