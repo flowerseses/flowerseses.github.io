@@ -115,6 +115,7 @@ the most hateful bit (not really, I don't know why the hostility to knn). go bac
 Even though there's some integration on the laplace/flux concentration, I think I also need to just, seriously refresh that math base. Maybe a paper-based sidequest. And then bring it back with the approximations (euler, rk, whatever else is there, I do not remember this well, but seems necessary). find a nice way to visualize/show (probably with one of the above lines?)
 
 core stuff to erosion things: minimal droplet w/o drainage area, then add flow accumulation, finish in per-pixel erosion filter (see <https://frozenfractal.com/blog/2025/6/6/around-the-world-23-hydraulic-erosion/> maybe, or the Lague stuff from coding train?)
+
 work throught the inconvergent stuff (<https://inconvergent.net/>)?
  
 This is kind of it for now - this is reproduced (and continues) in [the repo](https://github.com/flowerseses/of_sketchbook), followed by collected literature I would like to explore/read, both on a general level, as well as for the specific 5 things in the "statement" section above, and then actual updates and notes as I keep working on this.
