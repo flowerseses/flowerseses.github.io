@@ -1,7 +1,7 @@
 ---
 tags: 'posts'
 title: 'I think about birds. a lot.'
-date: 2026-11-29
+date: 2026-23-02
 ---
 # I think about birds. A lot.
 
