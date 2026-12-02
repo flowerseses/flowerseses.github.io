@@ -14,7 +14,7 @@ I have spent a lot of time (SO much time) just thinking, daydreaming about makin
 What do I care about? What are these things that I keep coming to back, and back again, in art, in music, in film, in everyday observation? I feel weird making a list here but maybe that makes the most sense.
 - birds. it's always [birds](https://flowerses.gay/words/firstbirds/), I always come back to them. yes, yes, starlings and their murmurations, but just flocks in general; pigeons, ducks, sparrows, swallows, anything. The movement, coordination and communication, the shapes and sounds and swells and falls. there is SO much I want to do here - math- and physics-based sims, agents and fragment shaders, density distributions, 2d and 3d spaces and mappings. but all of it is movement, movement, movement.
 - moss, lichen, things that grow and change. (yes, plants too, but that, I feel, drags me away from a more interesting, focused core). a slower, more minimal approach, and yet connected
-- water - ripples, caustics (oh caustics) and anything and everything. I'm a bit afraid of the complexity of physics here, but there should be less intimidating avenues of entry, esp caustics
+- water - ripples, caustics (oh caustics) and anything and everything. I'm a bit afraid of the complexity of physics here, but there should be less intimidating avenues of entry
 - erosion. I think about this, like with birds, so much. it's another slowing down time and process, and smaller, gradual change in contrast with what water forces on us. This can be as simple and basic as possible, but then get needlessly complex (affectionate/enthusiastic).
 - noise and loss. loss of signal, packet loss, and how systems change/recover/mutate/fall apart when loss of signal enters into the equation. This has, I think, been a driving throughline to all my thoughts on future projects. Like, yes, modelling a cool starling murmuration is exciting and would bring joy. but. what, then, happens when the nearest-neighbor communication gets unstable, or breaks down? are there moments/parameter sets where entirely new flocks split off because of noise and signal loss? what shapes does this make? I think this slides SO neatly into my other points above that it almost ties a neat bow on top. (feels, almost too neat. and yet, not really too too explored, though I need to read SO MANY papers and books, if I want to tackle this in the way that seems coherent and exciting)
 
@@ -31,6 +31,7 @@ I've made so many forays into generative art over the last (fuck, 2 decades?) an
 I've, in the past months, experimented with a number of things. I was really hopeful for Haskell, but I just could not find a comfortable enough way to do everything I was interested in. Quill/Clojure was kind of the same, I just could never find a place where I was comfortable or excited enough to do it.
 
 The final two choices ended up being Rust/Nannou and openFrameworks. Even though rust was a much more exciting option, after almost two months of messing around, I just do not think nannou is in a place that will be fun for me, setting up things really ended up being like pulling teeth.
+
 so. openFrameworks it is.
 
 ### an aside: how does a piece of generative art look? how do I share and display it?
@@ -61,7 +62,7 @@ step 2: exercises. brainstorm/plan a list of really, really small sketches to do
 
 steps 3-infinity: research, read the papers linked below. Make notes. make experiments from these notes. hell, make blogposts. start picking at the sides of these bigger ideas, until something coalesces. (maybe also join some active generative/digital art communities, post and share, work with others? I do not like the idea of self promotion, but that is also directly in contrast to the wanting to make art that people will see and be affected by. There is only so much excitement I can have for my own projects/ideas, tho.)
 
-### exercises: small elements to build as I read theory
+### Step 1 thoughts
 I don't think I can do what I have been doing before, with p5 or python, and just have throwaway projects, or one folder per idea, and keep doing that, esp not with oF and compilation and packages and imports and and and and
 so, as I mentioned above: what if I make just a runner/scaffold/base? At first I thought of it as a copyable template but, I mean. Why not just make a thing that will pull in any sketch I prepare and let me apply the same parameters/rendering to it? This might also be a MISTAKE, but I am willing to try and see, I think it might make prototyping really fast at the cost of an initial few days of development. Though, first, make a very simple sketch that works, THEN build this and try and reuse/remake that sketch's loops there.
 
@@ -78,11 +79,12 @@ An important note here - figure out, in advance, how much state a sketch/project
 
 Additional thought - while interactive dev is nice to see that it works, it might be nice to also make the headless rendering repeat the animation process with different seeds (maybe in parallel) to just have more visual interest. Do I also need to think about something like a "interesting/useful seeds" db/registry?
 
+### exercises: small elements to build as I read/reread theory
 some sketch/project ideas for this early funtime
 - go back to nature of code, do some of the really basic stuff from there and around (basic circle packing, dithering, truchet tiles, basic basic agents, recursive sudivision, mazes/graphs and graph traversal, all that jazz)
-- value noise from scratch: 1D then 2D, integer/fractional split, hash, mix vs cubic interpolation, a bunch more. kinda going back to the noise/thread project from 2018/19. images as output, have as base to see if anything is useable later. (do I want to restart the noise/thread? have something to do while I am not screens and not work?)
-- vector fields in 2d and 3d. just build, show, maybe figure out a way to store, these could be useful later. reuse some of the noise above? images.
-- particle/agent + vector field. just one little guy, let it wander. image of path, video of movement, vector field visible/not. then add children and following behaviors (expand on the nature of code bit above)
+- value noise from scratch: 1D then 2D, integer/fractional split, hash, mix vs cubic interpolation, a bunch more. kinda going back to the noise/embroidery project from 2018/19. images as output, have as base to see if anything is useable later. (do I want to restart the noise/embroidery/fiber arts thread? have something to do while I am not screens and not work?)
+- flow fields in 2d and 3d. just build, show, maybe figure out a way to store, these could be useful later. reuse some of the noise above? images.
+- particle/agent + flow field. just one little guy, let it wander. image of path, video of movement, vector field visible/not. then add children and following behaviors (expand on the nature of code bit above)
 - go fucking BIG on flow fields. static images and animations, 100k (or more?) particles. mess with optimization, find oF-specific traps, see how fragment shaders work.
 - as a bonus to the above, repeat 100+ headless loops, varying seeds and colors, and curate results. small number of outputs, maybe fuck around with video editing and splice some together.
 - try and make clouds/rocks/marble/textures from the value noise using fractal brownian motion, domain warp and ridged multifractals (maybe a small fractal digression before this?). parametrized all the way, images
@@ -96,9 +98,9 @@ some sketch/project ideas for this early funtime
 
 I think this is where the basics kind of stop. should be time to start looking at things specific to actual future projects might be. these are more vague, but will definitely come to a point of clarity as time goes:
 
-One of the things I've seen even in a small look at the collected literature below is that it's laplace all the way down. Maybe build a solver? Jacobi, Gauss–Seidel, SOR, Dirichlet + Neumann. this will need more research and maybe a small math refresher on these. I am not sure what good/useful outputs of this look like, but should be interesting, and a big common ground/library for a lot of future work
+One of the things I've seen even in a small look at the collected literature below is that it's laplace all the way down. Maybe build a solver? Jacobi, Gauss–Seidel, Dirichlet, whaterver else there is. this will need more research and maybe a small math refresher on these. I am not sure what good/useful outputs of this look like, but should be interesting, and a big common ground/library for a lot of future work
 
-Also also. look at flux concentration (just laplace, but around a disc, integrate around rim?), this seems really useful in some of the lichen modelling that is based on CO2 concentrations around lichen and it's effect on growth. Maybe read up a bit on laws of diffusion?
+Also also. look at flux concentration, this seems really useful in some of the lichen modelling that is based on CO2 concentrations around lichen and it's effect on growth. Maybe read up a bit on laws of diffusion?
 
 Another big thread seems to be Jacobians. Find resources, read, make sketches.
 
