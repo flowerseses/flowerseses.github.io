@@ -1,5 +1,25 @@
 [
   {
+    "slug": "birds",
+    "title": "birds",
+    "images": [
+      {"file": "1.jpg", "alt": "in preparation", "caption": "in preparation"},
+      {"file": "2.jpg", "alt": "", "caption": "a welcome"},
+      {"file": "3.jpg", "alt": "", "caption": "crow breakfast"},
+      {"file": "4.jpg", "alt": "", "caption": "crow breakfast (2)"},
+      {"file": "6.jpg", "alt": "", "caption": "lined all up"},
+      {"file": "15.jpg", "caption": ""},
+      {"file": "5.jpg", "alt": "", "caption": ""},
+      {"file": "10.jpg", "alt": "", "caption": ""},
+      {"file": "11.jpg", "alt": "", "caption": ""},
+      {"file": "8.jpg", "alt": "", "caption": ""},
+      {"file": "9.jpg", "alt": "", "caption": ""},
+      {"file": "12.jpg", "alt": "", "caption": "our murre"},
+      {"file": "13.jpg", "alt": "", "caption": "trying to remember"},
+      {"file": "7.jpg", "alt": "", "caption": "borps for a friend"}
+    ]
+  },
+  {
     "slug": "another-time",
     "title": "an impersonal history in vignettes",
     "images": [

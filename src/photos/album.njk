@@ -9,18 +9,42 @@ permalink: "/photos/{{ album.slug }}/index.html"
 eleventyComputed:
   title: "{{ album.title }}"
 ---
-<h3>{{ album.title }}</h3>
-<div class="gallery">
-{%- for img in album.images %}
-  {%- set i = loop.index %}
-  <figure id="t-{{ i }}">
-    <a href="#p-{{ i }}"><img src="/photos/{{ album.slug }}/{{ img.file }}" width="480"
-       sizes="(min-width: 60em) 22rem, 45vw" alt="{{ img.alt }}"></a>
-    <figcaption>{{ img.alt }}</figcaption>
-  </figure>
-  <figure class="lb" id="p-{{ i }}">
-    <a class="lb-close" href="#t-{{ i }}">close ×</a>
-    <img src="/photos/{{ album.slug }}/{{ img.file }}" eleventy:widths="1600" alt="{{ img.alt }}">
+{%- set n = album.images | length %}
+<h1 class="sr-only">{{ album.title }}</h1>
+
+<section class="album">
+{%- for s in album.images %}
+  {%- set pv = loop.index - 1 %}
+  {%- if pv < 1 %}{% set pv = n %}{% endif %}
+  {%- set nx = loop.index + 1 %}
+  {%- if nx > n %}{% set nx = 1 %}{% endif %}
+
+
+
+  <figure class="slide">
+    <input class="slide-state" type="radio" name="slide-{{ album.slug }}"
+           id="{{ album.slug }}-{{ loop.index }}"
+          aria-label="Slide {{ loop.index }} of {{ n }}"
+           {% if loop.first %}checked{% endif %}>
+
+    {%- if s.file %}
+      <img src="/photos/{{ album.slug }}/{{ s.file }}" alt="{{ s.alt }}"
+           width="1200" height="800" decoding="async"
+           {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+    {%- else %}
+      <p class="slide-text">{{ s.text }}</p>
+    {%- endif %}
+
+    {%- if s.file and (s.caption or s.alt) %}
+      <figcaption>{{ s.caption or s.alt }}</figcaption>
+    {%- endif %}
+
+    <nav class="ctrl">
+      <label class="arrow" for="{{ album.slug }}-{{ pv }}" aria-label="Previous">←</label>
+      <span class="count" aria-hidden="true">{{ loop.index }}<span class="slash">/</span>{{ n }}</span>
+      <label class="arrow" for="{{ album.slug }}-{{ nx }}" aria-label="Next">→</label>
+    </nav>
   </figure>
 {%- endfor %}
-</div>
+</section>
+

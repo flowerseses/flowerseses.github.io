@@ -1,1 +1,1 @@
-export default { tags: "posts", layout: "base.njk" };
+export default { layout: "base.njk", tags: "posts" };
