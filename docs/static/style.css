@@ -295,6 +295,7 @@ html{ -webkit-text-size-adjust:100% }l
     margin-inline: calc(-1 * var(--pad));
     background-position: 50% 50%;
   }
+  .hero::after{ display: none }
 
   /* nav: full-bleed sticky bar, readable, tappable */
   .side{
